@@ -29,3 +29,7 @@
 ## Limitations
 
 Only registry-installed third-party bundles are upgraded automatically. Automatic rollback and compatibility checks are provided by DSH's plugin manager; the updater does not approve new build scripts or restart the application.
+
+## License
+
+[MIT](./LICENSE) © ClearBallad (SerenaNoir)
