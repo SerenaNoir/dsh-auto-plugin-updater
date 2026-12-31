@@ -1,0 +1,4 @@
+- insert:
+    - id: auto-plugin-updater
+      name: 'dsh-auto-plugin-updater'
+      config: {}

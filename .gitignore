@@ -1,0 +1,7 @@
+# 运行时生成的更新报告，不随仓库提交
+last-run.json
+last-run.json.tmp
+
+# 依赖与日志
+node_modules/
+*.log

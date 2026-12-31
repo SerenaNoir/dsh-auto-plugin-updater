@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="Startup plugin updater">
+  <defs>
+    <linearGradient id="apu-refresh" x1="5" y1="5" x2="31" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B6BE8"/>
+      <stop offset="1" stop-color="#14A88C"/>
+    </linearGradient>
+  </defs>
+  <path d="M6.54 13.83A12.2 12.2 0 0 1 27.35 10.16" stroke="url(#apu-refresh)" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M29.92 13.22L24.9 12.22L29.8 8.1Z" fill="#2B6BE8"/>
+  <path d="M29.46 22.17A12.2 12.2 0 0 1 8.66 25.84" stroke="url(#apu-refresh)" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M6.08 22.78L11.11 23.78L6.2 27.9Z" fill="#14A88C"/>
+  <path d="M18 22.4V14.1M14.2 17.9L18 14.1L21.8 17.9" stroke="#2B6BE8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

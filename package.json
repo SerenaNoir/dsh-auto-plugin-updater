@@ -1,0 +1,30 @@
+{
+  "name": "dsh-auto-plugin-updater",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "打开 DeepSeek Harness 约 15 秒后，自动在后台检查并升级已安装的第三方 npm 插件，始终选择兼容当前版本的最新正式版（优先 latest）。不更新自己，跳过内置/官方、本地、Git 和仅有预发布版的插件。安装失败由宿主自动回滚，不会自动批准构建脚本。新版本重启后生效，过程与结果写入宿主日志和插件目录的 last-run.json。",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "updater.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

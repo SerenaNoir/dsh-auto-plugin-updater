@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Startup plugin updater",
+    "description": "About 15 seconds after each DeepSeek Harness startup, checks installed third-party npm plugins in the background and upgrades them to the newest compatible stable release (preferring the latest tag). It never updates itself and skips official/bundled, local, Git, and prerelease-only plugins. The host rolls back failed installations automatically, and new build scripts are never approved automatically. Updated code takes effect after a restart; results are written to the host log and last-run.json in the plugin directory."
+  }
+}
